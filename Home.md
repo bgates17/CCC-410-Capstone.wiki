@@ -1,10 +1,8 @@
 # CCC-410 Capstone Project - By Benjamin Gates
 ## Capstone Ideas:
 
-* Penetration Testing Tools
+* [Penetration Testing Tools](https://github.com/bgates17/CCC-410-Capstone/wiki/Penetration-Testing-Topic-Idea)
 * 
-
-### My second idea is to
 
 ## Capstone Resources:
 
