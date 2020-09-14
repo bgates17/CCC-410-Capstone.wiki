@@ -4,7 +4,15 @@
 |  | A complete guide on Metasploit |
 | [2](references#2) | [“Learn MySQL Fast, Easy and Fun.” MySQL Tutorial, 30 Mar. 2020](https://www.mysqltutorial.org/).
 | |  MySQL and PHP tutorials included on the site |
-| [3](references#3) | GNS3 Security, GNS3 documentation. (n.d.). Retrieved August 28, 2020, from https://mother.github.io/docs/using-gns3/administration/gns3-securityf. 
-| | GNS3 Documentation on security issues and mitigation measures for GNS3 |
-| [4](references#4) | 
-| |
+| [3](references#3) | [“Getting Started with Burp Suite (Professional and Community Edition).” PortSwigger](https://portswigger.net/burp/documentation/desktop/getting-started).
+| | ABC |
+| [4](references#4) | []().
+| | ABC |
+| [5](references#5) | []().
+| | ABC |
+| [6](references#6) | []().
+| | ABC |
+| [7](references#7) | []().
+| | ABC |
+| [8](references#8) | []().
+| | ABC |
