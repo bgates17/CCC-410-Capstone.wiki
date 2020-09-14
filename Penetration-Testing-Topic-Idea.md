@@ -6,3 +6,6 @@ Last semester I took a penetration testing class with Adam and I loved it. I wan
 
 # Topic Description
 My goal with this project is not only to use new tools to exploit web servers but to also document my findings and create an organized guide on how to use these tools. I hope that with what I create, I can eventually use my findings in the field and help others understand the tools and how they work.
+
+# MindMap:
+[Map and Description](https://github.com/bgates17/CCC-410-Capstone/wiki/Penetration-Testing-MindMap)
