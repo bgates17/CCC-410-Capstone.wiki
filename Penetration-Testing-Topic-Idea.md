@@ -9,3 +9,6 @@ My goal with this project is not only to use new tools to exploit web servers bu
 
 # MindMap:
 [Map and Description](https://github.com/bgates17/CCC-410-Capstone/wiki/Penetration-Testing-MindMap)
+
+# Projects:
+[Project 1](https://github.com/bgates17/CCC-410-Capstone/wiki/Project-1)
