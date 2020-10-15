@@ -10,3 +10,9 @@
 ### Burp Suite
 https://portswigger.net/burp/documentation/desktop/penetration-testing
 * From the link above, I would like to explore the scanner, intruder, and clickbandit. All of which are shown how to do through the link.
+
+### Metasploit
+https://www.exploit-db.com/docs/english/44040-the-easiest-metasploit-guide-you%E2%80%99ll-ever-read.pdf
+* Starting on page 43 on the link above, I will be looking at various ways of gathering information about a web server and looking for vulnerabilities within the webserver.
+* I also have some of my own resources from previous classes that I can look at in order to exploit web servers.
+
