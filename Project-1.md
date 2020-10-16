@@ -6,6 +6,12 @@
 * I added Metasploit which can be accessed using terminal and typing "msfconsole"
 * I downloaded burp suite which can be accessed in the kali search bar
 
+### Possible Target's
+* http://www.dvwa.co.uk/
+* https://www.vulnhub.com/entry/badstore-123,41/
+* https://sourceforge.net/projects/mutillidae/
+* https://blog.rapid7.com/2011/12/23/where-can-i-find-vulnerable-machines-for-my-penetration-testing-lab/
+
 ## Researching Tools
 ### Burp Suite
 https://portswigger.net/burp/documentation/desktop/penetration-testing
@@ -15,4 +21,3 @@ https://portswigger.net/burp/documentation/desktop/penetration-testing
 https://www.exploit-db.com/docs/english/44040-the-easiest-metasploit-guide-you%E2%80%99ll-ever-read.pdf
 * Starting on page 43 on the link above, I will be looking at various ways of gathering information about a web server and looking for vulnerabilities within the webserver.
 * I also have some of my own resources from previous classes that I can look at in order to exploit web servers.
-
