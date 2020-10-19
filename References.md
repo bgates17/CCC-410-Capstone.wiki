@@ -16,3 +16,5 @@
 | | Web server exploits that I could try doing |
 | [8](references#8) | [Atan. “What Is CTF and How to Get Started!” DEV Community, DEV Community, 7 May 2020](https://dev.to/atan/what-is-ctf-and-how-to-get-started-3f04).
 | | A CTF guide and challenges that I can try |
+| [9](references#9) | [Yeahhub. “Install DVWA (Damn Vulnerable Web Application) in Kali Linux - Detailed Tutorial.” Yeah Hub, 22 Mar. 2019, www.yeahhub.com/install-dvwa-kali-linux/.](https://www.yeahhub.com/install-dvwa-kali-linux/).
+| | Installing DVWA onto Kali Linux |
