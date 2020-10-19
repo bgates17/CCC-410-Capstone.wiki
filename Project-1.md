@@ -11,7 +11,7 @@
 ### Target's Set Up
 * Metasploitable2: To exploit with Metasploit. Found from this [link](https://information.rapid7.com/download-metasploitable-2017-thanks.html)
 * Gruyere: A vulnerable website that is good for practicing Cross-site scripting. [Link](http://google-gruyere.appspot.com/part1)
-* DVWA Web Server on a Kali box. Setup Guide.
+* DVWA Web Server on a Kali box. [Setup Guide.](https://github.com/bgates17/CCC-410-Capstone/wiki/Kali-DVWA-Setup)
 
 ### Possible Target's
 * http://www.dvwa.co.uk/
