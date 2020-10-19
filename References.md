@@ -18,3 +18,7 @@
 | | A CTF guide and challenges that I can try |
 | [9](references#9) | [Yeahhub. “Install DVWA (Damn Vulnerable Web Application) in Kali Linux - Detailed Tutorial.” Yeah Hub, 22 Mar. 2019, www.yeahhub.com/install-dvwa-kali-linux/.](https://www.yeahhub.com/install-dvwa-kali-linux/).
 | | Installing DVWA onto Kali Linux |
+| [10](references#10) | [“Download Metasploitable - Intentionally Vulnerable Machine.” Rapid7, information.rapid7.com/download-metasploitable-2017-thanks.html. ](https://information.rapid7.com/download-metasploitable-2017-thanks.html).
+| | A VM called metasploitable that can be downloaded |
+| [11](reference#11) | [“Web Application Exploits and Defenses (Part 1).” Web Application Exploits and Defenses, google-gruyere.appspot.com/part1.](http://google-gruyere.appspot.com/part1).
+| | A website for Cross-Site scripting practice |
