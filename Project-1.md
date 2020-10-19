@@ -1,6 +1,7 @@
 # Project 1 Milestones:
 
 * [Network Chart](https://github.com/bgates17/CCC-410-Capstone/wiki/Network)
+* [Project Board](https://github.com/bgates17/CCC-410-Capstone/projects/2)
 
 ## Setting Up VMs
 ### Kali 2019 VM
