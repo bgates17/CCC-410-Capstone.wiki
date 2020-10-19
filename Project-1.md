@@ -1,5 +1,7 @@
 # Project 1 Milestones:
 
+* [Network Chart](https://github.com/bgates17/CCC-410-Capstone/wiki/Network)
+
 ## Setting Up VMs
 ### Kali 2019 VM
 * I downloaded 2019 Kali and set it up on VMWare. I plan on using this VM to exploit web servers.
