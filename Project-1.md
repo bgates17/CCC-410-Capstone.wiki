@@ -7,8 +7,11 @@
 * I downloaded 2019 Kali and set it up on VMWare. I plan on using this VM to exploit web servers.
 * I added Metasploit which can be accessed using terminal and typing "msfconsole"
 * I downloaded burp suite which can be accessed in the kali search bar
+
 ### Target's Set Up
 * Metasploitable2: To exploit with Metasploit. Found from this [link](https://information.rapid7.com/download-metasploitable-2017-thanks.html)
+* Gruyere: A vulnerable website that is good for practicing Cross-site scripting. [Link](http://google-gruyere.appspot.com/part1)
+
 ### Possible Target's
 * http://www.dvwa.co.uk/
 * https://www.vulnhub.com/entry/badstore-123,41/
