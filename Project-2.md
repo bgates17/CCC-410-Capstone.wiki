@@ -7,7 +7,9 @@
 
 ## Researching Commands for Metasploit and BurpSuite
 ### Metasploit
+https://www.exploit-db.com/docs/english/44040-the-easiest-metasploit-guide-you%E2%80%99ll-ever-read.pdf
 
 ### BurpSuite
+https://portswigger.net/burp/documentation/desktop/penetration-testing
 
 ## Demo
