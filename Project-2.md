@@ -41,3 +41,7 @@ https://www.exploit-db.com/docs/english/44040-the-easiest-metasploit-guide-you%E
 https://portswigger.net/burp/documentation/desktop/penetration-testing
 
 ## Demo
+
+## Future Deliverables
+* For a challenge and deeper look I could create another target VM called "Metasploitable 3"
+* I could try using Nessus
