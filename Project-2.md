@@ -39,6 +39,14 @@ https://www.exploit-db.com/docs/english/44040-the-easiest-metasploit-guide-you%E
 
 ## Researching BurpSuite
 https://portswigger.net/burp/documentation/desktop/penetration-testing
+### Doing a quick scan on the dashboard tab
+* Click "New Scan"
+* Type in the URL you want to scan (ex. badstores URL)
+* Details of the scan will be shown
+### Other Feautures 
+* Using the "Target" and "Site Map" tab you can see the structure of the websites and vulnerabilities within them
+* The "proxy" tab can be used to intercept traffic
+* Using "intruder" to create customized attacks or use automated attacks
 
 ## Demo
 
