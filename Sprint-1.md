@@ -7,5 +7,5 @@
 * Document everything I do
 
 # Tasks:
-* On project board
+* [Task Board](https://github.com/bgates17/CCC-410-Capstone/projects/3)
 
