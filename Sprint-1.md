@@ -64,7 +64,11 @@
 * `mysql -h 192.168.1.83 -u root`
 
 ## Using our Shells
+### Add Sudo User
 * First, I want to ensure access to the target just incase users/passwords get removed.
 * `adduser ben`
-* `usermod -aG sudo ben`
-* The file is blocked so this didn't work. (Looking for a fix)
+* `usermod -aG admin ben`
+
+### Find User Credentials
+* `cat /etc/passwd`
+* This is a list of all users
