@@ -9,7 +9,7 @@
 # Tasks:
 * [Task Board](https://github.com/bgates17/CCC-410-Capstone/projects/3)
 
-# Problem:
+# Problems:
 * My msfconsole wasn't able to access the database needed to use db. A quick fix was to do the following.
 * `service postgresql start`
 * `msfdb init`
