@@ -72,3 +72,26 @@
 ### Find User Credentials
 * `cat /etc/passwd`
 * This is a list of all users
+* Copy and paste the list into a text file on Kali
+* `cat /etc/shadow-`
+* This is a list of all hashed passwords
+* Copy and paste the list into a text file on Kali also
+* We are ready for John the Ripper
+
+## Using John the Ripper
+* John the ripper is already installed on Kali 2019
+* First, we unshadow the files by combining them with the following command
+* `unshadow /root/Desktop/users /root/Desktop/shadow > unshadowed.db`
+* The above command takes the passwd and shadow files and combines them into the unshadowed file
+* Next we want to run John on the file
+* `sudo john -show /root/Desktop/unshadowed.db`
+* The username and passwords will then be listed
+
+### Results from John
+* After using John, I was left with a few accounts and passwords
+* `sys:batman`
+* `klog:123456789`
+* `msfadmin:msfadmin`
+* `postgres:postgres`
+* `user:user`
+* `service:service`
