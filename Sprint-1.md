@@ -3,8 +3,9 @@
 
 # Objectives:
 * Find as many exploits I can by using Metasploit on Metasploitable2
-* Figure out how to use BurpSuite and test on Metasploitable2
+* Use the exploits found
 * Document everything I do
+* Mitigation
 
 # Tasks:
 * [Task Board](https://github.com/bgates17/CCC-410-Capstone/projects/3)
