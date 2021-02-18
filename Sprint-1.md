@@ -106,6 +106,11 @@
 * On port 1524, the metasploitable back door open shell, we can get rid of the backdoor by deleting it in the file. In this case, the backdoor is located in the /etc/inetd.conf file. Once deleted and restarted, the backdoor will be closed.
 * There are many more ways to secure the metasploitable 2 web server, but most of it comes down to getting rid of unneeded programs and updating the ones needed.
 
+# Creating a Backdoor
+* knockd and netcat
+
+# Setting up Nessus
+
 # Sources:
 * [John the Ripper](https://tools.kali.org/password-attacks/john)
 * [Metasploitable Mitigation](https://akvilekiskis.com/work/metasploitable/index.html)
