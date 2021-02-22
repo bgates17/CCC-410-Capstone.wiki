@@ -9,6 +9,7 @@
 
 # Tasks:
 * [Task Board](https://github.com/bgates17/CCC-410-Capstone/projects/3)
+* All of my tasks were completed so I decided to also get Nessus set up for my next sprint. I was also going to make my own back door on Metasploit, but I ran out of time and decided to do it next week.
 
 # Problems:
 * My msfconsole wasn't able to access the database needed to use db. A quick fix was to do the following.
