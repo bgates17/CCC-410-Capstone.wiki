@@ -110,6 +110,14 @@
 * knockd and netcat
 
 # Setting up Nessus
+* Register at this [link.](https://www.tenable.com/products/nessus/nessus-essentials)
+* Download Nessus for Kali [here.](https://www.tenable.com/downloads/nessus?loginAttempted=true)
+* `sudo dpkg -i Nessus-8.11.0-debian_amd64.deb`
+* `systemctl start nessusd.service`
+* Go to `https://kali:8834/`
+* Type in the activation code
+* Create an account
+* Wait for Nessus to initialize
 
 # Sources:
 * [John the Ripper](https://tools.kali.org/password-attacks/john)
