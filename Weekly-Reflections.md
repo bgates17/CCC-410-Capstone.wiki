@@ -10,3 +10,6 @@
 
 ## Week 4: 
 * I started off by continuing my exploitation of metasploitable 2 and I changed my objectives slightly. Instead of using burpsuite on metasploitable, which didn't seem like much sense in the first place, I decided to use the exploits found and look into mitigation. I decided to use the shells to create a user for myself and then use John the Ripper to get all the available usernames and passwords on the server. I then looked into the exploits and found out how to fix a lot of them. Finally, I downloaded Nessus and initialized it so I'll have it ready for testing. I was going to try and create my own back door, but I didn't have time. This will get done next week.
+
+## Week 5:
+* This week was mainly just planning for Sprint 2. I created tasks on my project board for the things I have planned so far and I also created a wiki page with my statement and objectives. I scheduled a meeting for Thursday the 4th at 10:45 AM. The only other thing I did this week was creating my own backdoor on Metasploitable. I'm in good shape for Sprint 2 and hopefully, I won't run into too many issues.
