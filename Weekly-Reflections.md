@@ -13,3 +13,6 @@
 
 ## Week 5:
 * This week was mainly just planning for Sprint 2. I created tasks on my project board for the things I have planned so far and I also created a wiki page with my statement and objectives. I scheduled a meeting for Thursday the 4th at 10:45 AM. The only other thing I did this week was creating my own backdoor on Metasploitable. I'm in good shape for Sprint 2 and hopefully, I won't run into too many issues.
+
+## Week 6:
+* I started on Sprint 2. I realized that I had the community version of Burp, so I applied to get a free trial of the Professional version which will allow me to actually do vulnerability scans. Since I have to wait to hear back, I decided to start the Sprint using Nessus on BadStore.
