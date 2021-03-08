@@ -21,5 +21,6 @@
 * Some of the biggest issues are OpenSSL, Apache HTTP, and HTTP.
 ## Scanning DVWA
 * Using a quick scan on DVWA I found a bunch of vulnerabilities.
+### Results
 * 2 High and 6 Medium vulnerabilities.
 * Apache and HTTP seem to be the worst since they are out of date.
