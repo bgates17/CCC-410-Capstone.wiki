@@ -17,5 +17,7 @@
 ## Scanning BadStore
 * Using Nessus, I created a new scan using the default web application test scan. I set the target to my Badstore server.
 ### Results
-* There were 6 critical, 16 high, 33 medium, 4 low, and 32 info vulnerabilities on badstore.
+* There were 6 critical, 16 high, 33 medium, and 4 low vulnerabilities on badstore.
 * Some of the biggest issues are OpenSSL, Apache HTTP, and HTTP.
+## Scanning DVWA
+* Using a quick scan on DVWA I found a bunch of vulnerabilities.
