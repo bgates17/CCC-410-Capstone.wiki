@@ -49,6 +49,7 @@
 * "searchquery" parameter is vulnerable to SQL and XSS ("etsix<script>alert(1)</script>knt5p")
 * "fullname" parameter is vulnerable to SQL and XSS ("v4ikw<script>alert(1)</script>us7yclpvzu7")
 * "email" parameter is vulnerable to SQL and XSS ("g3vmg<script>alert(1)</script>v3nk7txtshg")
+* "vnewpasswd" and "newemail" are vulnerable to SQL and XSS
 ### Medium Risk
 * TLS Certificate is not trusted and it has expired
 ### Low Risk (not all shown)
