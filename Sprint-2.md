@@ -4,7 +4,6 @@
 # Objectives:
 * Create my own backdoor on Metasploitable
 * Move on to Burpsuite
-* Test Burp on Metasploitable to get basics down
 * Explore Nessus
 * Try DVWA or BadStore and begin exploiting
 * Documentation
