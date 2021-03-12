@@ -32,6 +32,25 @@
 * Then I went through the installer using all the defaults.
 * I then had to set the license file which I downloaded from my email.
 * The free trial was given to me for a month (until 04/09/2021)
+
 ## Scanning DVWA
-* Click on "new scan"
-* 
+* Click on "new scan" and set the target to "HTTP://192.168.1.62/DVWA"
+### Results
+* There were 1(high risk), 0(medium risk), 1(low risk), and 3(informational) vulnerabilities.
+* There wasn't much revealed other than a clear-text password submitted of "password", the communications being unencrypted, a cookie without HTTPOnly flag set (allows for XSS attack), and a lot of information about XSS and SQL injection being a potential risk.
+
+## Scanning BadStore
+* Click on "new scan" and set the target to "HTTP://192.168.1.31"
+* A lot more vulnerabilities were shown than the scan on DVWA.
+### Results
+* There were 13(high risk), 1(medium risk), 4(low risk), and 58(informational) vulnerabilities.
+### High Risk (not all shown)
+* Clear text password of "passwd"
+* "searchquery" parameter is vulnerable to SQL and XSS ("etsix<script>alert(1)</script>knt5p")
+* "fullname" parameter is vulnerable to SQL and XSS ("v4ikw<script>alert(1)</script>us7yclpvzu7")
+* "email" parameter is vulnerable to SQL and XSS ("g3vmg<script>alert(1)</script>v3nk7txtshg")
+### Medium Risk
+* TLS Certificate is not trusted and it has expired
+### Low Risk (not all shown)
+* Unencrypted communications
+* Password autofill enabled
