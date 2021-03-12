@@ -24,3 +24,14 @@
 ### Results
 * 2 High and 6 Medium vulnerabilities.
 * Apache and HTTP seem to be the worst since they are out of date.
+
+# BurpSuite:
+## Installation and Free Trial Key
+* I needed to apply for the professional edition of Burp in order to get the scanning tools I wanted. This took a few days, but I eventually got a license key.
+* I downloaded the installer and ran it with ` bash (filename) `
+* Then I went through the installer using all the defaults.
+* I then had to set the license file which I downloaded from my email.
+* The free trial was given to me for a month (until 04/09/2021)
+## Scanning DVWA
+* Click on "new scan"
+* 
