@@ -55,7 +55,7 @@
 * Unencrypted communications
 * Password autofill enabled
 
-## Monitoring Traffic on BadStore
+## Monitoring Traffic on BadStore Using Proxy
 * Using the Proxy tab on Burp I can monitor the packets going to and from badstore.
 * Using the embedded browser for testing purposes, I can get a sense of how the proxy tab works.
 * First I can browse to 192.168.1.31 and see all the packets coming in.
