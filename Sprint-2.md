@@ -88,7 +88,7 @@ kbookout/sendmeapo/10.100.100.20
 * I reset the "admin" password so now the admin credentials are "admin":"welcome"
 ### Admin Account
 * After logging in with the Admin credentials I can now access a lot more
-* By going to (192.168.1.31/cgi-bin/badstore.cgi?action=admin) I have a few options. This includes
+* By going to (192.168.1.31/cgi-bin/badstore.cgi?action=admin) I have a few options. This includes:
 ```
 View sales reports
 Reset user password
@@ -98,8 +98,9 @@ Show current users
 Troubleshooting
 Backup databases
 ```
+## Admin Account Usage
 ### Sales Reports
-* Information included is
+* Information included is:
 ```
 Date
 Time
@@ -111,3 +112,19 @@ IP
 Credit card number
 Expiration date
 ```
+### Reset Password Tab
+* This tab can reset any users password including its own. The good thing about this tab is that you can see all the usernames and it basically gives you access to all the accounts.
+### Add and Delete User
+* This tab is pretty self-explanatory. Add or delete users...
+### Show Current Users
+* This tab gives you all the usernames, encrypted passwords, password hints, full names, and roles.
+* We now have access to all accounts
+### Troubleshooting
+* This tab gives us a lot of information about the server. (Some info is important)
+```
+Server: Apache/1.3.28 (unix) mod_ssl/2.8.15 OpenSSL/0.9.7c
+Remote Port: 43640
+Root Document Path: /usr/local/apache/htdocs
+```
+### Backup Databases
+* This button allows us to backup the user information and order data to 192.168.1.31/backup giving us access to this data without having admin access.
