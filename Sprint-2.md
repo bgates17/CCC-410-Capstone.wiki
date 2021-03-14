@@ -72,3 +72,18 @@
 1003:amFuZXVzZXIvd2FpdGluZzRGcmlkYXkvMTcyLjIyLjEyLjE5
 1004:a2Jvb2tvdXQvc2VuZG1lYXBvLzEwLjEwMC4xMDAuMjA=
 ```
+* After a quick google they seemed to be encrypted with Base64
+* Results of decryption below
+```
+joeuser/password/platnum/192.168.100.56
+kroemer/s3Cr3t/gold/10.100.100.1
+janeuser/waiting4Friday/172.22.12.19
+kbookout/sendmeapo/10.100.100.20
+```
+* We now have supplier credentials and IPs
+
+## Accounts
+### Resetting Password
+* You can reset the password for any account and all you need is the username and security color. There are only a few colors to choose from so basically you can trial and error until the password gets reset. The passwords get reset to "Welcome".
+* I reset the "admin" password so now the admin credentials are "admin":"welcome"
+### 
