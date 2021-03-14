@@ -55,6 +55,30 @@
 * Unencrypted communications
 * Password autofill enabled
 
+## Monitoring Traffic on BadStore
+* Using the Proxy tab on Burp I can monitor the packets going to and from badstore.
+* Using the embedded browser for testing purposes, I can get a sense of how the proxy tab works.
+* First I can browse to 192.168.1.31 and see all the packets coming in.
+* If I want to get some information I can try logging into the admin account while listening.
+* The raw packet is intercepted as shown below:
+```
+POST /cgi-bin/badstore.cgi?action=login HTTP/1.1
+Host: 192.168.1.31
+Content-Length: 38
+Cache-Control: max-age=0
+Upgrade-Insecure-Requests: 1
+Origin: http://192.168.1.31
+Content-Type: application/x-www-form-urlencoded
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/88.0.4324.150 Safari/537.36
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.9
+Referer: http://192.168.1.31/cgi-bin/badstore.cgi?action=loginregister
+Accept-Encoding: gzip, deflate
+Accept-Language: en-US,en;q=0.9
+Connection: close
+
+email=admin&passwd=Welcome&Login=Login
+```
+* This includes the login information in unencrypted clear-text
 # Exploiting BadStore:
 ## URL
 ### Robots.txt
@@ -128,3 +152,5 @@ Root Document Path: /usr/local/apache/htdocs
 ```
 ### Backup Databases
 * This button allows us to backup the user information and order data to 192.168.1.31/backup giving us access to this data without having admin access.
+
+## Getting SSH access
