@@ -152,5 +152,3 @@ Root Document Path: /usr/local/apache/htdocs
 ```
 ### Backup Databases
 * This button allows us to backup the user information and order data to 192.168.1.31/backup giving us access to this data without having admin access.
-
-## Getting SSH access
