@@ -16,3 +16,6 @@
 
 ## Week 6:
 * I started on Sprint 2. I realized that I had the community version of Burp, so I applied to get a free trial of the Professional version which will allow me to actually do vulnerability scans. Since I have to wait to hear back, I decided to start the Sprint using Nessus on BadStore and DVWA. I tried out different scans and got a bunch of vulnerabilities for each. I also continued to keep up with documentation.
+
+## Week 7:
+* This week I did the brunt of my testing. I had access to the Professional version of Burp which gave me access to scans. I scanned DVWA and BadStore to get some information off of the two servers. I also took a deep dive into BadStore and got a lot of information off of the website. All of this information is located in my wiki for Sprint 2. I think I did a pretty good job getting the amount of information that I did, however, I would have liked to have gotten a shell onto the actual server, but I could always do this later. It also didn't seem necessary since I got all the important information already. I completed my documentation and I also did my demo.
