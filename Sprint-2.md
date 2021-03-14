@@ -54,3 +54,21 @@
 ### Low Risk (not all shown)
 * Unencrypted communications
 * Password autofill enabled
+
+# Exploiting BadStore:
+## URL
+### Robots.txt
+* In Burp I went to the (Target/SiteMap/Badstore) tab to look for information.
+* I found a directory on badstore that was (/robots.txt)
+* In the URL I went to (192.168.1.31/robots.txt) to see what was on the page.
+* The page listed a few more directories that were "disallowed" but still worked.
+* Directories included (/upload, /supplier, /cgi-bin, /backup, /scanbot)
+### Supplier and Accounts
+* I browsed to 192.168.1.31/supplier which led to another page /accounts. (192.168.1.31/supplier/accounts)
+* The information on this page seemed to be usernames and passwords as listed below. They also seem to be encrypted.
+```
+1001:am9ldXNlci9wYXNzd29yZC9wbGF0bnVtLzE5Mi4xNjguMTAwLjU2DQo=
+1002:a3JvZW1lci9zM0NyM3QvZ29sZC8xMC4xMDAuMTAwLjE=
+1003:amFuZXVzZXIvd2FpdGluZzRGcmlkYXkvMTcyLjIyLjEyLjE5
+1004:a2Jvb2tvdXQvc2VuZG1lYXBvLzEwLjEwMC4xMDAuMjA=
+```
