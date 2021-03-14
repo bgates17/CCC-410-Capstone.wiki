@@ -86,4 +86,28 @@ kbookout/sendmeapo/10.100.100.20
 ### Resetting Password
 * You can reset the password for any account and all you need is the username and security color. There are only a few colors to choose from so basically you can trial and error until the password gets reset. The passwords get reset to "Welcome".
 * I reset the "admin" password so now the admin credentials are "admin":"welcome"
-### 
+### Admin Account
+* After logging in with the Admin credentials I can now access a lot more
+* By going to (192.168.1.31/cgi-bin/badstore.cgi?action=admin) I have a few options. This includes
+```
+View sales reports
+Reset user password
+Add user
+Delete user
+Show current users
+Troubleshooting
+Backup databases
+```
+### Sales Reports
+* Information included is
+```
+Date
+Time
+Cost
+Count
+Items
+Account
+IP
+Credit card number
+Expiration date
+```
