@@ -19,3 +19,6 @@
 
 ## Week 7:
 * This week I did the brunt of my testing. I had access to the Professional version of Burp which gave me access to scans. I scanned DVWA and BadStore to get some information off of the two servers. I also took a deep dive into BadStore and got a lot of information off of the website. All of this information is located in my wiki for Sprint 2. I think I did a pretty good job getting the amount of information that I did, however, I would have liked to have gotten a shell onto the actual server, but I could always do this later. It also didn't seem necessary since I got all the important information already. I completed my documentation and I also did my demo.
+
+## Week 8: 
+* This week was a slow week for me. I did all my planning for Sprint 3 by creating tasks on my project board and planning things in my wiki. I'm going to schedule a meeting within the next couple of days to check-in with my professor. Since it was our "unofficial" spring break, I really didn't get around to doing much. I mainly just mentally destressed to prepare for the next couple of months.
