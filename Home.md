@@ -2,7 +2,13 @@
 ## Capstone Ideas:
 * [Penetration Testing Tools](https://github.com/bgates17/CCC-410-Capstone/wiki/Penetration-Testing-Topic-Idea)
 
+## Sprints
+* [Sprint 1](https://github.com/bgates17/CCC-410-Capstone/wiki/Sprint-1)
+* [Sprint 2](https://github.com/bgates17/CCC-410-Capstone/wiki/Sprint-2)
+* [Sprint 3](https://github.com/bgates17/CCC-410-Capstone/wiki/Sprint-3)
+
 ## Weekly Reflections:
 * [Weekly Reflections](https://github.com/bgates17/CCC-410-Capstone/wiki/Weekly-Reflections)
+
 ## References:
 * [References](https://github.com/bgates17/CCC-410-Capstone/wiki/References)
