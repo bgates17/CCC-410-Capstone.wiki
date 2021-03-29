@@ -22,3 +22,6 @@
 
 ## Week 8: 
 * This week was a slow week for me. I did all my planning for Sprint 3 by creating tasks on my project board and planning things in my wiki. I'm going to schedule a meeting within the next couple of days to check-in with my professor. Since it was our "unofficial" spring break, I really didn't get around to doing much. I mainly just mentally destressed to prepare for the next couple of months.
+
+## Week 9:
+* I slowly got back into things with my project this week. First, I set up a meeting with my professor for 9:30 AM on the 29th of March. We will most likely go over sprint 3 to make sure I am on track with my project. I also began my testing on DVWA by doing a Burp scan on the host. I did a scan on the host in the last sprint, however, I didn't give credentials for the scan to actually access the application to find vulnerabilities. I finished task 1 while also starting task 2. The next 2 weeks will be the brunt of this sprint.
