@@ -38,5 +38,22 @@
 * Using the information from the Burp Scan, we know the password is "password"
 * After a few guesses, I figured out the username was "admin"
 * John the Ripper or hydra could be used to find credentials if they weren't as easily guessable
+### Results
+```
+Username = admin
+Password = password
+```
 ## Command Injection
-* 
+* You can end the ping line by inputting a semi-colon and then adding something after it (ex. "; whoami)
+* This means you can find out information with whatever privileges the website has
+### Results
+```
+whoami = www-data
+hostname = kali
+ip addr = 192.168.1.62/24
+ls = help, index.php, and source
+```
+## CSRF
+* We can change the password for our user on this tab
+* Using burp we can intercept the request packet to get more information about the GET request
+` GET /DVWA/vulnerabilities/csrf/?password_new=123&password_conf=123&change=change HTTP/1.1 `
