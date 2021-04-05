@@ -25,3 +25,6 @@
 
 ## Week 9:
 * I slowly got back into things with my project this week. First, I set up a meeting with my professor for 9:30 AM on the 29th of March. We will most likely go over sprint 3 to make sure I am on track with my project. I also began my testing on DVWA by doing a Burp scan on the host. I did a scan on the host in the last sprint, however, I didn't give credentials for the scan to actually access the application to find vulnerabilities. I finished task 1 while also starting task 2. The next 2 weeks will be the brunt of this sprint.
+
+## Week 10:
+* Most of my testing happened this week. I was able to complete a more complex Nessus scan on my target DVWA. I also did the rest of my exploitation on DVWA. I went through the majority of the different tabs on the DWVA application and I also made a lot of solid documentation. We met on Thursday to talk about the sprint and what is coming up next. I also did my demo for sprint 3.
