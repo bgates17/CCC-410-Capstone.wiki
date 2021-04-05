@@ -50,7 +50,7 @@ Login Method = POST
 ```
 ## Scan
 * I then created a scan using the policy I created above
-### Results
+## Results
 ```
 SQL Injection
 XML Injection
