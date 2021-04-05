@@ -33,6 +33,35 @@
 * I can log in using admin credentials, however, Burp can get the username and password by intercepting the unencrypted packet
 * Burp can also intercept anything happening on the web page. I logged in using brute force and Burp Proxy got the credentials.
 
+# Nessus on DVWA:
+## Policy
+* I created a policy within Nessus to use the DVWA credentials to actually access the website
+* Full configuration of the credential form for HTTP below:
+```
+Authentication method = HTTP login form
+Username = admin
+Password = password
+Login Page = /DVWA/login.php
+Login Submission Page = /DVWA/login.php
+Login Parameters = username=%USER%&password=%PASS%&Login=Login
+Check Authentication Page = /DVWA/index.php
+Regex to Verify = WARNING!
+Login Method = POST
+```
+## Scan
+* I then created a scan using the policy I created above
+### Results
+```
+SQL Injection
+XML Injection
+HTTP Header Injection
+Cookie Injection
+XSS
+SSL
+Path Traversal with CGI
+XSRF
+```
+
 # Exploiting DVWA:
 ## Brute Force
 * Using the information from the Burp Scan, we know the password is "password"
@@ -96,3 +125,5 @@ a' OR ''=';
 <script> alert("Hacked") </script>
 <script> alert(document.cookie) </script>
 ```
+# Sources:
+* https://owasp.org/www-pdf-archive/Web_Application_Vul_Testing_with_Nessus_2012.02.01.pdf (Page 82-122)
