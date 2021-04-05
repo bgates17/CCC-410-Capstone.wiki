@@ -5,7 +5,6 @@
 * Continue exploring BurpSuite on DVWA
 * Begin exploring DVWA and exploiting it
 * Continue using Nessus on DVWA
-* (Blank for now)
 * Documentation
 * Demo
 
