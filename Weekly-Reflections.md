@@ -28,3 +28,6 @@
 
 ## Week 10:
 * Most of my testing happened this week. I was able to complete a more complex Nessus scan on my target DVWA. I also did the rest of my exploitation on DVWA. I went through the majority of the different tabs on the DWVA application and I also made a lot of solid documentation. We met on Thursday to talk about the sprint and what is coming up next. I also did my demo for sprint 3.
+
+## Week 11:
+* This week was mostly the planning week for me. I planned out my sprint and decided how I was going to wrap it up. I'm mostly going to work on a guide and if I have time at the end of the sprint I might do a couple of youtube tutorials, however, my free trial for BurpSuite professional has expired so I won't be able to show that. I also set up a meeting with my professor for next week. I also did a little tweaking to my wiki documentation and started on the guide, but nothing too crazy has happened yet.
