@@ -12,6 +12,9 @@
 * [Sprint 3](https://github.com/bgates17/CCC-410-Capstone/wiki/Sprint-3)
 * [Sprint 4](https://github.com/bgates17/CCC-410-Capstone/wiki/Sprint-4)
 
+## Final Guide:
+* [Final Guide](https://github.com/bgates17/CCC-410-Capstone/wiki/Final-Guide)
+
 ## Weekly Reflections:
 * [Weekly Reflections](https://github.com/bgates17/CCC-410-Capstone/wiki/Weekly-Reflections)
 
