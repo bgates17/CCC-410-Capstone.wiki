@@ -31,3 +31,6 @@
 
 ## Week 11:
 * This week was mostly the planning week for me. I planned out my sprint and decided how I was going to wrap it up. I'm mostly going to work on a guide and if I have time at the end of the sprint I might do a couple of youtube tutorials, however, my free trial for BurpSuite professional has expired so I won't be able to show that. I also set up a meeting with my professor for next week. I also did a little tweaking to my wiki documentation and started on the guide, but nothing too crazy has happened yet.
+
+## Week 12:
+* This week I had my meeting with my professor and talked about how I'm on track to completing my project. We also talked about how I could make a couple of videos next week to go along with my guide for visual learners. I'll have to do some more research on that so I don't do a video that someone else may have already done. I did a lot of my guide, however, it still needs a little bit of polishing. I might ask a classmate or a friend to read through it to see if it's easy to follow and if I can add anything to it. Overall, I'm pretty much done with my project and it just needs a little bit of polishing up next week.
