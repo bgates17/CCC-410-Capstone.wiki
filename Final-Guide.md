@@ -69,6 +69,12 @@ Connection: close
 email=admin&passwd=Welcome&Login=Login
 ```
 * This includes the login information in unencrypted clear-text
+### Scanning/Proxy on DVWA
+* Add credentials to the scan before we run it. Using "Application Login" set the credentials to "admin:password".
+* Now run the scan.
+* There should be a bunch of vulnerabilities including a clear text submission of "password" as the password and some other informational issues.
+* Now using the proxy tab as we did before, we can browse to our IP (ex. HTTP://192.168.1.63/DVWA)
+* When we log into DVWA, the POST packet will show the credentials as seen in the last proxy listener.
 
 ## Nessus
 ### Basic Scan on BadStore
@@ -186,7 +192,5 @@ nc 192.168.1.83 6996
 
 ## DVWA:
 
-
-# Notes:
 
 # Sources:
