@@ -19,6 +19,15 @@
 ## DVWA:
 * Either create another Kali Machine for DVWA or use the same Kali as set up before.
 * Once the machine is set up, follow [this guide](https://www.yeahhub.com/install-dvwa-kali-linux/) to add DVWA.
+## Nessus:
+* Register at this [link.](https://www.tenable.com/products/nessus/nessus-essentials)
+* Download Nessus for Kali [here.](https://www.tenable.com/downloads/nessus?loginAttempted=true)
+* `sudo dpkg -i Nessus-8.11.0-debian_amd64.deb`
+* `systemctl start nessusd.service`
+* Go to `https://kali:8834/`
+* Type in the activation code
+* Create an account
+* Wait for Nessus to initialize
 
 # Assessing Vulnerabilities:
 ## Metasploit on Metasploitable
