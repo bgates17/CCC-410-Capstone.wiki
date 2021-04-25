@@ -95,7 +95,7 @@ MySQL -h 192.168.1.83(TARGET IP) -u root
 ```
 adduser ben
 usermod -aG admin ben
-'''
+```
 ### Finding User Information
 * Now we can try to get all the other users and passwords on the machine.
 ```
