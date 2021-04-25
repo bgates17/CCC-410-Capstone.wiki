@@ -41,9 +41,55 @@ db_nmap -v -T4 -PA -sV --version-all --osscan-guess -A -sS -p 1-65535 192.168.1.
 * A few open ports that are exploitable are ports 21, 1524, and 3306. These are not the only exploitable ports.
 
 ## BurpSuite
+### Pre-Requisites
+* In order to use the scanning portion of BurpSuite we need the professional version. There is a one-month free trial that I used for this project. This isn't necessary for exploiting our Target machines.
+### Scanning/Proxy on BadStore
+* Click on "new scan" and set the target to "HTTP://192.168.1.31" or whatever IP BadStore is.
+* The scan should produce a bunch of high-risk vulnerabilities.
+* The biggest was a clear-text password of "passwd" being shown.
+* Next we can use the proxy tab to monitor traffic on BadStore.
+* Click on embedded browser and browse to BadStore.
+* Log in to the admin account which for me was "admin:passwd"
+* The proxy tab should have intercepted the POST with the following packet details:
+```
+POST /cgi-bin/badstore.cgi?action=login HTTP/1.1
+Host: 192.168.1.31
+Content-Length: 38
+Cache-Control: max-age=0
+Upgrade-Insecure-Requests: 1
+Origin: http://192.168.1.31
+Content-Type: application/x-www-form-urlencoded
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/88.0.4324.150 Safari/537.36
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.9
+Referer: http://192.168.1.31/cgi-bin/badstore.cgi?action=loginregister
+Accept-Encoding: gzip, deflate
+Accept-Language: en-US,en;q=0.9
+Connection: close
+
+email=admin&passwd=Welcome&Login=Login
+```
+* This includes the login information in unencrypted clear-text
 
 ## Nessus
-
+### Basic Scan on BadStore
+* Log into Nessus with the credentials you created and do a quick web application scan. Set the target to be the IP of the BadStore server.
+* There should be a few critical, high, and medium vulnerabilities that are shown.
+### Privilege Scan on DVWA
+* We need to create a policy on Nessus for our scan. This will have the credentials used so we can access the application.
+* The configuration of the Policy is shown below:
+```
+Authentication method = HTTP login form
+Username = admin
+Password = password
+Login Page = /DVWA/login.php
+Login Submission Page = /DVWA/login.php
+Login Parameters = username=%USER%&password=%PASS%&Login=Login
+Check Authentication Page = /DVWA/index.php
+Regex to Verify = WARNING!
+Login Method = POST
+```
+* Now we can run a scan using this policy.
+* We should now have a bunch of vulnerabilities listed after the scan has run.
 
 # Exploiting Target Machines:
 ## Metasploitable
