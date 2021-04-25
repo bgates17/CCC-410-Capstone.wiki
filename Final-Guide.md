@@ -194,3 +194,7 @@ nc 192.168.1.83 6996
 
 
 # Sources:
+* [John the Ripper](https://tools.kali.org/password-attacks/john)
+* [Metasploitable Mitigation](https://akvilekiskis.com/work/metasploitable/index.html)
+* [Nessus](https://linuxhint.com/nessus_installation_kali_linux/)
+* [OWASP](https://owasp.org/www-pdf-archive/Web_Application_Vul_Testing_with_Nessus_2012.02.01.pdf) (Page 82-122)
