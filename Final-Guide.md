@@ -3,6 +3,7 @@
 * It will also go over the basics of Metasploit, BurpSuite, and Nessus; Using them to assess vulnerabilities on our target machines.
 * We will also do some basic exploitations on our three target machines(for educational purposes only).
 ### Note: This is an extensive guide with a lot of information. I have created a few tutorial videos on youtube to make the process a little easier to follow. Check them out here:
+* [Setting up/Scanning/Exploiting Metasploitable2 - Capstone 1](https://youtu.be/eVc2xw5OPug) 
 
 # Setup:
 ## VMWare:
