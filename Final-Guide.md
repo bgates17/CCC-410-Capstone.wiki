@@ -5,7 +5,7 @@
 ### Note: This is an extensive guide with a lot of information. I have created a few tutorial videos on youtube to make the process a little easier to follow. Check them out here:
 * [Setting up/Scanning/Exploiting Metasploitable2 - Capstone 1](https://youtu.be/eVc2xw5OPug) 
 * [Setting up/Exploiting BadStore - Capstone 2](https://youtu.be/ueSMWVKurL8)
-
+* [Setting up/Exploiting DVWA - Capstone 3](https://youtu.be/CUKrFiOgM9I)
 # Setup:
 ## VMWare:
 * Download VMWare from [here](https://www.vmware.com/products/workstation-player/workstation-player-evaluation.html).
