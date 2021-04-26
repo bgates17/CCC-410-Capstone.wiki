@@ -34,3 +34,6 @@
 
 ## Week 12:
 * This week I had my meeting with my professor and talked about how I'm on track to completing my project. We also talked about how I could make a couple of videos next week to go along with my guide for visual learners. I'll have to do some more research on that so I don't do a video that someone else may have already done. I did a lot of my guide, however, it still needs a little bit of polishing. I might ask a classmate or a friend to read through it to see if it's easy to follow and if I can add anything to it. Overall, I'm pretty much done with my project and it just needs a little bit of polishing up next week.
+
+## Week 13:
+* This was the last week of Sprint 4. I finished up my guide and made it super easy to follow. I also created three videos to go along with my guide showing people how to exploit each of the target machines. I finished up my demo for sprint 4 and I made sure my project board was up to date.
