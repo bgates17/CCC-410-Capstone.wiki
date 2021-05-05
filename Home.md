@@ -23,6 +23,7 @@ The following sprints include using the tools to find vulnerabilities on my targ
 * [Final Guide](https://github.com/bgates17/CCC-410-Capstone/wiki/Final-Guide)
 
 ## Weekly Reflections:
+These are my weekly thoughts and reflections throughout the process of the entire project.
 * [Weekly Reflections](https://github.com/bgates17/CCC-410-Capstone/wiki/Weekly-Reflections)
 
 ## References:
