@@ -8,12 +8,12 @@ My personal objectives were to become more familiar with the tools I used and be
 * [Penetration Testing Tools](https://github.com/bgates17/CCC-410-Capstone/wiki/Penetration-Testing-Topic-Idea)
 
 ## Projects:
-* The following projects mainly focused on getting my environment set up and doing research on the tools I wanted to use for my main sprints.
+The following projects mainly focused on getting my environment set up and doing research on the tools I wanted to use for my main sprints.
 * [Project 1](https://github.com/bgates17/CCC-410-Capstone/wiki/Project-1)
 * [Project 2](https://github.com/bgates17/CCC-410-Capstone/wiki/Project-2)
 
 ## Sprints:
-* The following sprints include using the tools to find vulnerabilities on my targets and exploiting the target machines. All of this information can also be found in the final guide.
+The following sprints include using the tools to find vulnerabilities on my targets and exploiting the target machines. All of this information can also be found in the final guide.
 * [Sprint 1](https://github.com/bgates17/CCC-410-Capstone/wiki/Sprint-1)
 * [Sprint 2](https://github.com/bgates17/CCC-410-Capstone/wiki/Sprint-2)
 * [Sprint 3](https://github.com/bgates17/CCC-410-Capstone/wiki/Sprint-3)
